@@ -36,3 +36,6 @@
 |バナナ|フィアット|
 
 # Markdown Github 記法
+
+### 診断結果
+[こちら](Results)
