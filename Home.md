@@ -27,4 +27,4 @@
 1.２番
 1.３番
 
-[ニコニコ動画](https://www.nnn.ed.nico/lessons/482525838)
+[N予備校](https://www.nnn.ed.nico/lessons/482525838)
